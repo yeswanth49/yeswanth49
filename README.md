@@ -1,2 +1,2 @@
-you’re destined to witness great things
-and i’m destined to build great things
+> You’re destined to **witness great things**  
+> I’m destined to **build great things**
